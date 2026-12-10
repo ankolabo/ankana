@@ -2,7 +2,7 @@
 
 # ankana
 
-A Japanese keyboard for Android by **tslab** that is **flick-input only** — no QWERTY, no romaji typing. Context-aware neural conversion (dictionary conversion + neural reranking) that follows your sentence as you type, fully offline.
+A Japanese keyboard for Android by **tslab** that is **flick-input only** — no QWERTY, no romaji typing. Context-aware neural conversion (dictionary conversion + neural reranking) that follows your sentence as you type. Conversion is fully offline; network is used only for update checks.
 
 - Flick-only kana input with a split layout for one-handed portrait typing
 - Automatic conversion that follows your sentence context
@@ -22,7 +22,7 @@ Requires Android 10 or later. This repository is the product page and issue trac
 
 ## 日本語
 
-ankana（あんこ＋かな）は、文脈を読んで変換するフリック専用キーボードです。辞書変換＋ニューラルモデルによる候補の並べ替えで、完全オフラインで動作します。
+ankana（あんこ＋かな）は、文脈を読んで変換するフリック専用キーボードです。辞書変換＋ニューラルモデルによる候補の並べ替えで、変換は完全オフラインで動作します（通信はアップデート確認のみ）。
 
 - フリック専用入力（QWERTYなし）、縦分割レイアウト対応
 - 自動変換表示、ユーザー辞書
