@@ -1,4 +1,4 @@
-# Anko Keyboard
+# ankana
 
 A Japanese keyboard for Android by **tslab** that is **flick-input only** — no QWERTY, no romaji typing. Built on the Mozc conversion engine with context-aware automatic conversion.
 
@@ -10,8 +10,9 @@ A Japanese keyboard for Android by **tslab** that is **flick-input only** — no
 
 ## Get the app
 
-Anko Keyboard is sold directly (¥680, one-time) — after checkout, the APK download link is sent to your email within 24 hours.
+ankana is sold directly (¥680, one-time) — after checkout, the APK download link is sent to your email within 24 hours.
 
+- Download: [ankana v2.1.10](https://github.com/yuyatsujimoto08-hue/anko-keyboard/releases/tag/v2.1.10)
 - Product page (English): https://muse.ai/s/anko-keyboard-english-xnxw6hqxfaxpnyn/1tPvADDDOftDEPSW6Yz3ZCNIe5zqah3fTQDzcACCD6U
 - Product page (Japanese): https://muse.ai/s/ankokibodo-wxw6hqxfmkxgjxa/kAVTa-WMGZRiPb6d0lTdamvUZMBKaPK9wvgu7xIEJQA
 
