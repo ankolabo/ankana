@@ -19,3 +19,19 @@ ankana is free to download. Install the APK from the latest release (Android 10+
 - Product page (Japanese): https://muse.ai/s/ankokibodo-wxw6hqxfmkxgjxa/kAVTa-WMGZRiPb6d0lTdamvUZMBKaPK9wvgu7xIEJQA
 
 Requires Android 10 or later. This repository is the product page and issue tracker; the app itself is not distributed here.
+
+## 日本語
+
+ankana（あんこ＋かな）は、文脈を読んで変換するフリック専用キーボードです。辞書変換＋ニューラルモデルによる候補の並べ替えで、完全オフラインで動作します。
+
+- フリック専用入力（QWERTYなし）、縦分割レイアウト対応
+- 自動変換表示、ユーザー辞書
+- クリップボード履歴（20件）と、コピー直後にすぐ貼れるチップ
+- 長押しフリックガイド、削除キー左スワイプで全消去
+- テーマ10種（クリーム×あずきの「ankana」「ankanaダーク」含む）
+
+### ダウンロード
+
+無料で配布しています。最新リリースからAPKをインストールしてください（Android 10以降）。
+
+- Download: [ankana v2.1.10](https://github.com/ankolabo/ankana/releases/tag/v2.1.10)
