@@ -1,16 +1,18 @@
+<img width="1280" height="640" alt="ankana" src="https://github.com/user-attachments/assets/4d916531-1b07-4c43-a472-11feb9f3dc1b" />
+
 # ankana
 
-A Japanese keyboard for Android by **tslab** that is **flick-input only** — no QWERTY, no romaji typing. Built on the Mozc conversion engine with context-aware automatic conversion.
+A Japanese keyboard for Android by **tslab** that is **flick-input only** — no QWERTY, no romaji typing. Context-aware neural conversion (dictionary conversion + neural reranking) that follows your sentence as you type, fully offline.
 
 - Flick-only kana input with a split layout for one-handed portrait typing
 - Automatic conversion that follows your sentence context
 - User dictionary, names & places dictionary
 - Clipboard history (up to 20 items)
-- 8 flat themes
+- 10 flat themes, including cream/azuki ankana and ankana Dark
 
 ## Get the app
 
-ankana is sold directly (¥680, one-time) — after checkout, the APK download link is sent to your email within 24 hours.
+ankana is free to download. Install the APK from the latest release (Android 10+).
 
 - Download: [ankana v2.1.10](https://github.com/yuyatsujimoto08-hue/anko-keyboard/releases/tag/v2.1.10)
 - Product page (English): https://muse.ai/s/anko-keyboard-english-xnxw6hqxfaxpnyn/1tPvADDDOftDEPSW6Yz3ZCNIe5zqah3fTQDzcACCD6U
