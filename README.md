@@ -14,7 +14,7 @@ A Japanese keyboard for Android by **tslab** that is **flick-input only** — no
 
 ankana is free to download. Install the APK from the latest release (Android 10+).
 
-- Download: [ankana v2.1.10](https://github.com/yuyatsujimoto08-hue/anko-keyboard/releases/tag/v2.1.10)
+- Download: [ankana v2.1.10](https://github.com/ankolabo/ankana/releases/tag/v2.1.10)
 - Product page (English): https://muse.ai/s/anko-keyboard-english-xnxw6hqxfaxpnyn/1tPvADDDOftDEPSW6Yz3ZCNIe5zqah3fTQDzcACCD6U
 - Product page (Japanese): https://muse.ai/s/ankokibodo-wxw6hqxfmkxgjxa/kAVTa-WMGZRiPb6d0lTdamvUZMBKaPK9wvgu7xIEJQA
 
