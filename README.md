@@ -16,7 +16,7 @@ ankana is free to download. Install the APK from the latest release (Android 10+
 
 - Download: [ankana (latest release)](https://github.com/ankolabo/ankana/releases/latest)
 - Product page (English): https://muse.ai/s/ankana-english-xuu6xdxu0xqxumxgxg/XNMSScL7LOsQ8H86xxZhVqcbS9HXyvhF67VZkNaW__A
-- Product page (Japanese): https://muse.ai/s/ankokibodo-wxw6hqxfmkxgjxa/kAVTa-WMGZRiPb6d0lTdamvUZMBKaPK9wvgu7xIEJQA
+- Product page (Japanese): https://muse.ai/s/ankana-xexz6xdxtxxxkxi11xe/3Hkiy7dtBxixz-0jAZ4PCDe72K07XeegzZvpFILyz2U
 
 Requires Android 10 or later. This repository is the product page and issue tracker; the app itself is not distributed here.
 
